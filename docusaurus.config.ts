@@ -15,15 +15,15 @@ const config: Config = {
   },
 
   // Set the production url of your site here
-  url: 'https://panaversity.github.io',
+  url: 'https://sarsaj.github.io',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
-  baseUrl: '/ai-book/',
+  baseUrl: '/AI-BOOK-website-HAKATHON-1-QUATER-4/',
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
-  organizationName: 'panaversity', // Usually your GitHub org/user name.
-  projectName: 'ai-book', // Usually your repo name.
+  organizationName: 'sarsaj', // Usually your GitHub org/user name.
+  projectName: 'AI-BOOK-website-HAKATHON-1-QUATER-4', // Usually your repo name.
 
   onBrokenLinks: 'throw',
 
@@ -44,7 +44,7 @@ const config: Config = {
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
           editUrl:
-            'https://github.com/panaversity/ai-book/tree/main/',
+            'https://github.com/sarsaj/AI-BOOK-website-HAKATHON-1-QUATER-4/tree/main/',
         },
         blog: false, // Disable blog for now
         theme: {
@@ -75,7 +75,7 @@ const config: Config = {
           label: 'Modules',
         },
         {
-          href: 'https://github.com/panaversity/ai-book',
+          href: 'https://github.com/sarsaj/AI-BOOK-website-HAKATHON-1-QUATER-4',
           label: 'GitHub',
           position: 'right',
         },
@@ -110,7 +110,7 @@ const config: Config = {
           items: [
             {
               label: 'GitHub',
-              href: 'https://github.com/panaversity/ai-book',
+              href: 'https://github.com/sarsaj/AI-BOOK-website-HAKATHON-1-QUATER-4',
             },
           ],
         },
