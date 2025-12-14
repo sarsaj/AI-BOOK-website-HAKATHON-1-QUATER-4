@@ -18,7 +18,7 @@ const config: Config = {
   url: 'https://sarsaj.github.io',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
-  baseUrl: '/AI-BOOK-website-HAKATHON-1-QUATER-4/',
+  baseUrl: '/',
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
