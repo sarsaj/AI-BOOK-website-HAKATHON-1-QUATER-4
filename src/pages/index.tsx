@@ -21,6 +21,8 @@ const ModuleCard = ({ title, description, image, to, delay }) => (
   </Link>
 );
 
+import Chatbot from '../components/Chatbot';
+
 export default function Home(): JSX.Element {
   const { siteConfig } = useDocusaurusContext();
   return (
@@ -82,6 +84,7 @@ export default function Home(): JSX.Element {
           </div>
         </section>
       </main>
+      <Chatbot />
     </Layout>
   );
 }
